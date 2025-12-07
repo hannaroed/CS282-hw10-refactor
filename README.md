@@ -36,6 +36,37 @@ x4 = torch.randn(4, 3, 32, 32)
 out = eer(x4, entropy_tol=0.5, exit_early=True)
 ```
 
+## Environment Setup (UV)
+Use UV to create a clean, reproducible Python environment.
+
+On macOS/Linux:
+
+```sh
+# Create and activate a virtual environment
+uv venv
+source .venv/bin/activate
+
+# Install core packages
+uv pip install torch torchvision numpy matplotlib jupyter
+```
+
+On Windows (PowerShell):
+
+```ps1
+# Create and activate a virtual environment
+uv venv
+.\.venv\Scripts\Activate.ps1
+
+# Install core packages
+uv pip install torch torchvision numpy matplotlib jupyter
+```
+
+Launch notebooks:
+
+```sh
+uv run python -m jupyter notebook
+```
+
 ## Style
 - PEP 8 — Style Guide for Python Code
 - PEP 257 — Docstring Conventions
