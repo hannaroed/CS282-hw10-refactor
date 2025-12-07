@@ -1,6 +1,4 @@
-# CS282 HW10 Refactor
-
-Refactoring selected deep learning demos to improve code quality while preserving teaching value. Updates focus on Pythonic style, type hints, docstrings, and lightweight documentation.
+# CS282 HW10
 
 ## Repository Structure
 - `early_exit/`: Early-exit architectures and notebooks
@@ -11,12 +9,6 @@ Refactoring selected deep learning demos to improve code quality while preservin
 - `summarize/`: Summarization notebook (`q_summarize_part_1.ipynb`)
 - `main.py`: Optional entry point (if used in class demos)
 - `pyproject.toml`: Project configuration (initialized with `uv`)
-
-## What Was Refactored
-- Added explicit type hints and concise docstrings to `early_exit/architectures.py`.
-- Documented expected input/output shapes for each model.
-- Clarified early-exit interface and entropy threshold behavior.
-- Added `early_exit/README.md` with quick usage examples and references.
 
 ## Usage
 These demos are notebook-first. Open the notebooks in VS Code or Jupyter and run cells.
@@ -44,10 +36,8 @@ x4 = torch.randn(4, 3, 32, 32)
 out = eer(x4, entropy_tol=0.5, exit_early=True)
 ```
 
-## Style & Engineering References
+## Style
 - PEP 8 — Style Guide for Python Code
 - PEP 257 — Docstring Conventions
 - PEP 484 — Type Hints
 - PyTorch `nn.Module` docs
-
-See `early_exit/README.md` for details and citations.
