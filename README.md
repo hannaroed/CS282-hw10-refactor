@@ -5,7 +5,6 @@ Refactoring selected deep learning demos to improve code quality while preservin
 ## Repository Structure
 - `early_exit/`: Early-exit architectures and notebooks
 	- `architectures.py`: PyTorch models with type hints and docstrings
-	- `README.md`: Model summaries, usage snippets, and references
 	- `early_exit.ipynb`, `example_difficulty.ipynb`: notebooks demonstrating early-exit concepts
 	- `data.npy`, `test_data.npy`: example datasets
 - `hand_transformer/`: Transformer-related notebook (`q_hand_transformer.ipynb`)
